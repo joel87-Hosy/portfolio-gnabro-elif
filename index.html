@@ -1,0 +1,687 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio CV - GNABRO Schella Elif | RHCOM</title>
+    <!-- Polices Google modernes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@500;700&family=Work+Sans:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Icônes FontAwesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <style>
+      :root {
+        --primary: #ff6b35;
+        --primary-dark: #e85a24;
+        --primary-light: #fff2eb;
+        --text-dark: #111827;
+        --text-muted: #64748b;
+        --bg-main: linear-gradient(135deg, #fef7f2 0%, #fdfcfb 100%);
+        --card-bg: rgba(255, 255, 255, 0.9);
+        --border-color: #f0e3da;
+        --shadow: 0 18px 45px rgba(15, 23, 42, 0.08);
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        font-family: "Work Sans", sans-serif;
+        background: var(--bg-main);
+        color: var(--text-dark);
+        line-height: 1.7;
+        padding-bottom: 80px;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4 {
+        font-family: "Syne", sans-serif;
+        font-weight: 700;
+      }
+
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        backdrop-filter: blur(16px);
+        background: rgba(255, 255, 255, 0.85);
+        border-bottom: 1px solid rgba(255, 107, 53, 0.1);
+        box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04);
+      }
+
+      .nav-container {
+        max-width: 1180px;
+        margin: 0 auto;
+        padding: 1rem 2rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .logo {
+        font-size: 1.3rem;
+        color: var(--text-dark);
+        text-decoration: none;
+        letter-spacing: -0.5px;
+      }
+
+      .logo span {
+        color: var(--primary);
+      }
+
+      .nav-links {
+        list-style: none;
+        display: flex;
+        gap: 2rem;
+      }
+
+      .nav-links a {
+        text-decoration: none;
+        color: var(--text-muted);
+        font-weight: 600;
+        transition: color 0.2s ease;
+      }
+
+      .nav-links a:hover {
+        color: var(--primary);
+      }
+
+      .main-container {
+        max-width: 1180px;
+        margin: 0 auto;
+        padding: 0 2rem;
+      }
+
+      .hero {
+        display: flex;
+        align-items: center;
+        gap: 3.5rem;
+        min-height: 80vh;
+        padding: 4rem 0 3rem;
+        position: relative;
+      }
+
+      .hero::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(
+          circle at top left,
+          rgba(255, 107, 53, 0.15),
+          transparent 30%
+        );
+        z-index: -1;
+      }
+
+      .hero-content {
+        flex: 1;
+      }
+
+      .badge {
+        display: inline-block;
+        background: linear-gradient(90deg, var(--primary-light), #ffe7dc);
+        color: var(--primary-dark);
+        padding: 0.55rem 1.2rem;
+        border-radius: 999px;
+        font-size: 0.82rem;
+        font-weight: 700;
+        margin-bottom: 1.2rem;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+      }
+
+      .hero h1 {
+        font-size: clamp(2.2rem, 4vw, 3.4rem);
+        line-height: 1.1;
+        margin-bottom: 0.6rem;
+      }
+
+      .hero h2 {
+        font-size: 1.25rem;
+        color: var(--primary);
+        font-weight: 600;
+        margin-bottom: 1.2rem;
+      }
+
+      .hero p {
+        font-size: 1.05rem;
+        color: var(--text-muted);
+        margin-bottom: 1rem;
+        max-width: 680px;
+      }
+
+      .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+        margin: 1.5rem 0 1.8rem;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.6rem;
+        background: linear-gradient(135deg, var(--primary), #ff8a5b);
+        color: white;
+        padding: 0.85rem 1.6rem;
+        border-radius: 999px;
+        text-decoration: none;
+        font-weight: 700;
+        transition:
+          transform 0.2s ease,
+          box-shadow 0.2s ease;
+        box-shadow: 0 12px 28px rgba(255, 107, 53, 0.22);
+      }
+
+      .btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 16px 32px rgba(255, 107, 53, 0.3);
+      }
+
+      .stats-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+        margin-top: 1rem;
+      }
+
+      .stat-card {
+        background: var(--card-bg);
+        border: 1px solid var(--border-color);
+        border-radius: 16px;
+        padding: 0.95rem 1rem;
+        min-width: 145px;
+        box-shadow: var(--shadow);
+      }
+
+      .stat-card strong {
+        display: block;
+        color: var(--primary);
+        font-size: 1.1rem;
+      }
+
+      .stat-card span {
+        color: var(--text-muted);
+        font-size: 0.92rem;
+      }
+
+      .hero-image-wrapper {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .image-frame {
+        width: 315px;
+        height: 315px;
+        border-radius: 50%;
+        padding: 8px;
+        background: linear-gradient(135deg, var(--primary), #ffd3bd);
+        box-shadow: 0 24px 50px rgba(255, 107, 53, 0.2);
+        animation: float 4s ease-in-out infinite;
+      }
+
+      .image-frame img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: top center;
+        border-radius: 50%;
+        background-color: #f2f2f2;
+      }
+
+      .intro-grid {
+        display: grid;
+        grid-template-columns: 1.1fr 0.9fr;
+        gap: 1.5rem;
+        margin: 1rem 0 2rem;
+      }
+
+      .glass-card {
+        background: var(--card-bg);
+        border: 1px solid var(--border-color);
+        border-radius: 20px;
+        padding: 1.5rem;
+        box-shadow: var(--shadow);
+      }
+
+      .glass-card h3 {
+        font-size: 1.2rem;
+        margin-bottom: 0.75rem;
+      }
+
+      .glass-card p {
+        color: var(--text-muted);
+      }
+
+      .tag-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.7rem;
+        margin-top: 0.8rem;
+      }
+
+      .tag {
+        background: linear-gradient(90deg, #fff4ec, #fdf2eb);
+        border: 1px solid #f5d7c5;
+        color: var(--text-dark);
+        padding: 0.5rem 0.9rem;
+        border-radius: 999px;
+        font-size: 0.92rem;
+        font-weight: 600;
+      }
+
+      .section-block {
+        margin: 3rem 0;
+      }
+
+      .section-title {
+        font-size: 1.7rem;
+        margin-bottom: 1.4rem;
+        display: flex;
+        align-items: center;
+        gap: 0.8rem;
+      }
+
+      .section-title::after {
+        content: "";
+        height: 2px;
+        flex: 1;
+        background: linear-gradient(90deg, var(--primary), transparent);
+      }
+
+      .grid-2 {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1.5rem;
+      }
+
+      .timeline-item {
+        background: var(--card-bg);
+        border: 1px solid var(--border-color);
+        padding: 1.4rem 1.4rem 1.2rem;
+        border-radius: 18px;
+        margin-bottom: 1rem;
+        transition:
+          transform 0.2s ease,
+          border-color 0.2s ease;
+        box-shadow: var(--shadow);
+      }
+
+      .timeline-item:hover {
+        transform: translateY(-4px);
+        border-color: var(--primary);
+      }
+
+      .timeline-date {
+        font-size: 0.9rem;
+        color: var(--primary);
+        font-weight: 700;
+        margin-bottom: 0.4rem;
+      }
+
+      .timeline-title {
+        font-size: 1.12rem;
+        margin-bottom: 0.2rem;
+      }
+
+      .timeline-place {
+        font-size: 0.95rem;
+        color: var(--text-muted);
+        font-weight: 600;
+        margin-bottom: 0.8rem;
+      }
+
+      .timeline-item ul {
+        padding-left: 1.15rem;
+        color: var(--text-muted);
+        font-size: 0.95rem;
+      }
+
+      .timeline-item ul li {
+        margin-bottom: 0.4rem;
+      }
+
+      .skills-section {
+        background: linear-gradient(
+          135deg,
+          rgba(255, 255, 255, 0.9),
+          rgba(255, 242, 235, 0.95)
+        );
+        border: 1px solid var(--border-color);
+        padding: 2rem;
+        border-radius: 24px;
+        box-shadow: var(--shadow);
+      }
+
+      .skills-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.2rem;
+      }
+
+      .skill-box {
+        background: rgba(255, 255, 255, 0.85);
+        border: 1px solid var(--border-color);
+        border-radius: 18px;
+        padding: 1.2rem;
+      }
+
+      .skill-box h4 {
+        color: var(--primary);
+        margin-bottom: 1rem;
+        font-size: 1.05rem;
+      }
+
+      .tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.6rem;
+      }
+
+      .contact-banner {
+        background: linear-gradient(120deg, #111827 0%, #1f2937 100%);
+        color: white;
+        padding: 2.2rem;
+        border-radius: 24px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 3rem;
+        box-shadow: var(--shadow);
+      }
+
+      .contact-info {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1.2rem;
+      }
+
+      .contact-item {
+        display: flex;
+        align-items: center;
+        gap: 0.7rem;
+        font-size: 0.95rem;
+        background: rgba(255, 255, 255, 0.08);
+        padding: 0.7rem 0.9rem;
+        border-radius: 999px;
+      }
+
+      .contact-item i {
+        color: var(--primary);
+        font-size: 1.1rem;
+      }
+
+      @keyframes float {
+        0%,
+        100% {
+          transform: translateY(0px);
+        }
+        50% {
+          transform: translateY(-8px);
+        }
+      }
+
+      @media (max-width: 900px) {
+        .hero {
+          flex-direction: column-reverse;
+          text-align: center;
+          gap: 2rem;
+          padding-top: 2rem;
+        }
+        .hero-actions,
+        .stats-row {
+          justify-content: center;
+        }
+        .intro-grid,
+        .grid-2,
+        .skills-grid {
+          grid-template-columns: 1fr;
+        }
+        .contact-banner {
+          flex-direction: column;
+          gap: 1.2rem;
+          text-align: center;
+        }
+        .contact-info {
+          justify-content: center;
+        }
+        .image-frame {
+          width: 250px;
+          height: 250px;
+        }
+        .nav-links {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="nav-container">
+        <a href="#" class="logo">GNABRO <span>Schella Elif</span></a>
+        <ul class="nav-links">
+          <li><a href="#profil">Profil</a></li>
+          <li><a href="#experience">Expériences</a></li>
+          <li><a href="#formation">Formation</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <div class="main-container">
+      <section class="hero" id="profil">
+        <div class="hero-content">
+          <span class="badge">Stage de validation • BTS RHCOM</span>
+          <h1>
+            Je transforme les relations humaines en levier de performance.
+          </h1>
+          <h2>Gestion des Ressources Humaines & Communication</h2>
+          <p>
+            Étudiante en 2ème année de <strong>BTS RHCOM</strong>, je place
+            l’écoute, l’organisation et la communication au cœur de mon projet
+            professionnel. Mon objectif est de contribuer à des équipes plus
+            cohérentes, plus humaines et plus performantes.
+          </p>
+          <p>
+            Curieuse, dynamique et attentive aux détails, je souhaite mettre mes
+            compétences au service d’une structure qui valorise les talents et
+            la qualité de l’expérience humaine.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#contact" class="btn"
+              ><i class="fa-regular fa-handshake"></i> Me recruter</a
+            >
+            <a href="portfolio-gnabro.pptx" class="btn" download
+              ><i class="fa-solid fa-file-powerpoint"></i> Télécharger la
+              présentation</a
+            >
+          </div>
+
+          <div class="stats-row">
+            <div class="stat-card">
+              <strong>+2 ans</strong>
+              <span>de formation RH</span>
+            </div>
+            <div class="stat-card">
+              <strong>3</strong>
+              <span>expériences clés</span>
+            </div>
+            <div class="stat-card">
+              <strong>100%</strong>
+              <span>engagement</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-image-wrapper">
+          <div class="image-frame">
+            <img
+              src="assets/photo-cv-elif.jpeg"
+              alt="Portrait de Schella Elif GNABRO"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="intro-grid">
+        <article class="glass-card">
+          <h3>Pourquoi moi ?</h3>
+          <p>
+            Je suis à l’aise dans l’accueil, dans la coordination de la vie
+            quotidienne et dans l’écoute des besoins. Mon profil allie rigueur,
+            sens du service et goût du challenge.
+          </p>
+        </article>
+        <article class="glass-card">
+          <h3>Valeurs</h3>
+          <div class="tag-row">
+            <span class="tag">Écoute</span>
+            <span class="tag">Discrétion</span>
+            <span class="tag">Adaptabilité</span>
+            <span class="tag">Esprit d’équipe</span>
+          </div>
+        </article>
+      </section>
+
+      <section class="section-block" id="experience">
+        <h2 class="section-title">Expériences</h2>
+        <div class="grid-2">
+          <div class="timeline-item">
+            <div class="timeline-date">Juin 2022</div>
+            <h3 class="timeline-title">Service Accueil</h3>
+            <div class="timeline-place">
+              Magasin de robes de mariée — Riviera 2
+            </div>
+            <ul>
+              <li>Accueil chaleureux et prise en charge de la clientèle</li>
+              <li>Conseil client personnalisé et aide à la décision</li>
+              <li>Gestion des stocks et suivi des ventes</li>
+            </ul>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-date">Août 2021</div>
+            <h3 class="timeline-title">Gestionnaire Clientèle</h3>
+            <div class="timeline-place">Splash — Riviera Palmeraies</div>
+            <ul>
+              <li>Accueil physique des clients</li>
+              <li>Tenue, ouverture et gestion de la caisse</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-block" id="formation">
+        <h2 class="section-title">Formation</h2>
+        <div class="grid-2">
+          <div class="timeline-item">
+            <div class="timeline-date">2023 - 2024</div>
+            <h3 class="timeline-title">BTS RHCOM (Validé)</h3>
+            <div class="timeline-place">Abidjan</div>
+            <p style="color: var(--text-muted); font-size: 0.95rem">
+              Validation de la 2ème année en Gestion des Ressources Humaines et
+              Communication des Entreprises.
+            </p>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-date">2023 - 2024</div>
+            <h3 class="timeline-title">Baccalauréat Série A2</h3>
+            <div class="timeline-place">Lycée Moderne 1 de Gagnoa</div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-date">2019 - 2020</div>
+            <h3 class="timeline-title">BEPC</h3>
+            <div class="timeline-place">Lycée Moderne de Cocody</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="skills-section">
+        <h2
+          class="section-title"
+          style="justify-content: center; margin-bottom: 1.5rem"
+        >
+          Atouts & Compétences
+        </h2>
+        <div class="skills-grid">
+          <div class="skill-box">
+            <h4>Compétences métier</h4>
+            <div class="tags">
+              <span class="tag">Communication interne</span>
+              <span class="tag">Gestion du temps</span>
+              <span class="tag">Organisation</span>
+              <span class="tag">Leadership</span>
+            </div>
+          </div>
+
+          <div class="skill-box">
+            <h4>Soft skills</h4>
+            <div class="tags">
+              <span class="tag">Ponctuelle</span>
+              <span class="tag">Organisée</span>
+              <span class="tag">Discrète</span>
+              <span class="tag">Dynamique</span>
+            </div>
+          </div>
+
+          <div class="skill-box">
+            <h4>Langues & passions</h4>
+            <div class="tags">
+              <span class="tag">Français (Natif)</span>
+              <span class="tag">Anglais (Scolaire)</span>
+              <span class="tag">Lecture</span>
+              <span class="tag">Chant</span>
+              <span class="tag">Couture</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="contact-banner">
+        <div>
+          <h3 style="font-size: 1.6rem; margin-bottom: 0.3rem">
+            Prête à relever le défi ?
+          </h3>
+          <p style="color: #9ca3af">
+            Disponible immédiatement pour un stage de validation.
+          </p>
+        </div>
+        <div class="contact-info">
+          <div class="contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <span>07 18 60 52 91</span>
+          </div>
+          <div class="contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <span>gnabroelif840@gmail.com</span>
+          </div>
+          <div class="contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Cocody, Riviera 2</span>
+          </div>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>
